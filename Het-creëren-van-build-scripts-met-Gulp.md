@@ -1,4 +1,4 @@
-Zoals ik in mijn artikel over hoe je een project opzet ook al kort had vernoemd, zijn build tools handig voor de performance en snelheid van jouw website. In hetzelfde artikel heb ik het kort over de twee tools: Webpack en Vite. Voor dit artikel ga ik het hebben over de build tool Gulp. Veel van de build tools doen in principe hetzelfde, maar omdat ik eerder al met Gulp heb gewerkt, ga ik deze nu verder uitlichten.
+Zoals ik in mijn artikel over [hoe je een project opzet als Triple](https://github.com/dannyfrelink/weekly-nerd-2122/wiki/Hoe-zet-je-een-project-op-als-Triple%3F) ook al kort had vernoemd, zijn build tools handig voor de performance en snelheid van jouw website. In hetzelfde artikel heb ik het kort over de twee tools: Webpack en Vite. Voor dit artikel ga ik het hebben over de build tool Gulp. Veel van de build tools doen in principe hetzelfde, maar omdat ik eerder al met Gulp heb gewerkt, ga ik deze nu verder uitlichten.
 
 ![Gulp Logo](https://github.com/dannyfrelink/weekly-nerd-2122/blob/master/images/gulp.jpeg)
 
