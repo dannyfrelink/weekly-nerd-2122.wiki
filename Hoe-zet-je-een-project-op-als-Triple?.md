@@ -13,4 +13,5 @@ Al met al blijkt dat er best veel programma's aan te pas komen bij het opzetten 
 ## Bronnen:
 
 * About | Triple. (z.d.). Wearetriple. Geraadpleegd op 23 mei 2022, van https://www.wearetriple.com/en/about/
+* Van Vlokhoven, S. (2021, 14 januari). Achter de schermen van Esports Club: Frontend Developer Chanel. Esports Club. Geraadpleegd op 26 mei 2022, van https://www.esportsclub.nl/artikelen/achter-de-schermen-van-esports-club-front-end-developer-chanel
 * Sass: Syntactically Awesome Style Sheets. (z.d.). Sass-Lang. Geraadpleegd op 26 mei 2022, van https://sass-lang.com/
