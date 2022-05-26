@@ -34,6 +34,6 @@ body>div:nth-of-type(2) {
 
 ## Bronnen:
 
-* A Single Div. (z.d.). A Single Div. Geraadpleegd op 26 mei 2022, van https://a.singlediv.com/
 * Montoro, A. (z.d.). Alvaro Montoro. Codepen. Geraadpleegd op 26 mei 2022, van https://codepen.io/alvaromontoro
+* A Single Div. (z.d.). A Single Div. Geraadpleegd op 26 mei 2022, van https://a.singlediv.com/
 * Fireworks. (z.d.). GitHub. Geraadpleegd op 26 mei 2022, van https://dannyfrelink.github.io/firework-show/
