@@ -8,7 +8,29 @@ Na veel onderzoek te hebben gedaan over hoe het illustreren met CSS precies in z
 
 ![A Single Div](https://github.com/dannyfrelink/weekly-nerd-2122/blob/master/images/a-single-div.png)
 
-Ik deed onderzoek naar hoe dit precies in zijn werk gaat en vroeg hulp aan mijn docenten. Uiteindelijk besloot ik om gewoon het één en ander is te gaan proberen en gaandeweg te kijken waar ik tegenaan zou lopen. 
+Ik deed onderzoek naar hoe dit precies in zijn werk gaat en vroeg hulp aan mijn docenten. Uiteindelijk besloot ik om gewoon het één en ander is te gaan proberen en gaandeweg te kijken waar ik tegenaan zou lopen. Met een concept in gedachte was het tijd voor de code. Ik had bedacht om een Eiffeltoren te gaan maken en dit allemaal door één `div` te gebruiken. Ik splitste de toren op in kleinere stukken met behulp van `background-size` en zorgde dat deze allemaal de juiste positie hadden met `background-position`. Vervolgens kon ik met `background-image` aan ieder stukje een gradient meegeven om uiteindelijk tot de Eiffeltoren te komen. (GitHub, z.d.)
+
+```css
+/* Eiffel Tower */
+body>div:nth-of-type(2) {
+    position: relative;
+    margin: var(--heightTowerTop) auto 0;
+    height: 72vmin;
+    width: 32vmin;
+    background-image:
+        radial-gradient(ellipse at 10% -200%, transparent 78%,  var(--backgroundDarkMode) 78%),
+        radial-gradient(ellipse at 90% -200%, transparent 78%,  var(--backgroundDarkMode) 78%),
+        radial-gradient(ellipse at -150% -800%, transparent 85%, var(--backgroundDarkMode) 80% 92%, transparent 92% 100%),
+        radial-gradient(ellipse at 250% -800%, transparent 85%, var(--backgroundDarkMode) 80% 92%, transparent 92% 100%),
+        linear-gradient(90deg, transparent 0% 6.5%, var(--backgroundDarkMode) 6.5% 93.5%, transparent 93.5% 100%),
+        radial-gradient(circle at bottom, transparent 45%, var(--backgroundDarkMode) 45% 90%, transparent 90%);
+    background-size: 50% 60%, 50% 60%, 50% 23%, 50% 23%, 100% 6%, 100% 13%;
+    background-position: top left, top right, 0% 77.5%, 100% 77.5%, 0% 86.5%, bottom;
+    background-repeat: no-repeat;
+}
+```
+
+![Eiffeltoren](https://github.com/dannyfrelink/weekly-nerd-2122/blob/master/images/eiffel-tower.png)
 
 ## Bronnen:
 
