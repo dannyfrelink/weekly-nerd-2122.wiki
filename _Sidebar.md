@@ -1,13 +1,13 @@
 ## Weekly Nerd
 
-* [Cyd Stumpel]()
-* [Alvaro Montoro]()
-* [Fenna de Wilde]()
-* [Krijn Hoetmer]()
-* [Vitaly Friedman]()
-* [Chanel Mepschen]()
-* [Léonie Watson]()
-* [Rian Rietveld]()
+* [Cyd Stumpel](https://github.com/dannyfrelink/weekly-nerd-2122/wiki/Cyd-Stumpel)
+* [Alvaro Montoro](https://github.com/dannyfrelink/weekly-nerd-2122/wiki/Alvaro-Montoro)
+* [Fenna de Wilde](https://github.com/dannyfrelink/weekly-nerd-2122/wiki/Fenna-de-Wilde)
+* [Krijn Hoetmer](https://github.com/dannyfrelink/weekly-nerd-2122/wiki/Krijn-Hoetmer)
+* [Vitaly Friedman](https://github.com/dannyfrelink/weekly-nerd-2122/wiki/Vitaly-Friedman)
+* [Chanel Mepschen](https://github.com/dannyfrelink/weekly-nerd-2122/wiki/Chanel-Mepschen)
+* [Léonie Watson](https://github.com/dannyfrelink/weekly-nerd-2122/wiki/Léonie-Watson)
+* [Rian Rietveld](https://github.com/dannyfrelink/weekly-nerd-2122/wiki/Rian-Rietveld)
 
 ## Weekly Mingle
 
