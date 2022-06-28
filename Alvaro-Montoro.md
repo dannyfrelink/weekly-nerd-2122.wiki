@@ -1,5 +1,21 @@
 - UI manager bij visa
+- Maakt illustraties met CSS
+    - Voor werk en vrije tijd
+    - [Codepen](https://codepen.io/alvaromontoro/projects/)
 
-
-
-
+Volgens Alvaro is CSS meer dan alleen styling. Het is veel sterker dan mensen denken. Hieronder staan een aantal voorbeelden van wat je kan doen met CSS naast styling:
+- Drawing
+    - blend modes,
+    - clip paths,
+    - transformations,
+    - etc.
+- A11Y
+    - responsive,
+    - color contrast,
+    - user preferences,
+    - etc.
+- Coding
+    - small patterns, 
+    - pseudo-random, 
+    - complex apps,
+    - etc.
