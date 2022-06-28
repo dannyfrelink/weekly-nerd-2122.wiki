@@ -1,0 +1,3 @@
+Voor de meesterproef had ik De Voorhoede als mijn opdrachtgever. Hierdoor heb ik al meerdere keren gezeten met De Voorhoede om te horen over hoe het bedrijf in elkaar zit. Hierdoor ben ik uiteindelijk niet naar de Weekly Mingle gegaan.
+
+Wat ik wel over De Voorhoede te weten ben gekomen, is dat iedere vrijdag door een werknemer een talk wordt gehouden over een onderwerp naar keuze. Hierbij vertelt diegene over een project waar zij aan hebben gewerkt. Vaak kiezen zij een techniek ertussenuit die zij hebben gebruikt om deze verder toe te lichten. Hierdoor leren de werknemers elkaar meer over bepaalde technieken. Dit maakt alle werknemers een stuk veelzijdiger in hun werk.
