@@ -9,13 +9,13 @@
 ### The setup:
 - REACT/NEXT.js
 - Typescript
-- [ ] Makkelijk een bug te spotten
+    - Makkelijk een bug te spotten
 - ESLint & Prettier
 - Sass
 - Webpack/Vite (build tool)
-- [ ] Overstap naar Vite (gaat sneller)
+    - Overstap naar Vite (gaat sneller)
 - Babel (compiler)
-- [ ] Mogelijk om ES6 te schrijven voor browsers die het niet ondersteunen
+    - Mogelijk om ES6 te schrijven voor browsers die het niet ondersteunen
 
 ### Live zetten:
 - Azure/Azure DevOps
