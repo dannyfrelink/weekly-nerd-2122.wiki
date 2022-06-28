@@ -11,10 +11,10 @@
 
 ## Weekly Mingle
 
-* []()
-* []()
-* []()
-* []()
+* [Label A](https://github.com/dannyfrelink/weekly-nerd-2122/wiki/Label-A)
+* [DEPT](https://github.com/dannyfrelink/weekly-nerd-2122/wiki/DEPT)
+* [De Voorhoede](https://github.com/dannyfrelink/weekly-nerd-2122/wiki/De-Voorhoede)
+* [Build In Amsterdam](https://github.com/dannyfrelink/weekly-nerd-2122/wiki/Build-In-Amsterdam)
 
 ## Artikelen
 
