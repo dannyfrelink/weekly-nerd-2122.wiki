@@ -1,0 +1,3 @@
+De 'presentatie' bij DEPT vond ik erg tegenvallen. Van tevoren had ik in mijn hoofd dat er bij DEPT vast veel te leren valt. Dit vooral omdat in mijn hoofd DEPT één van de grootste bedrijven is.
+
+Helaas ging de 'presentatie' bij DEPT vooral over hoe tof het is om bij DEPT te werken. Er werd veelvoudig verteld over hoe tof de borrels zijn bij DEPT. Het voelde allemaal een beetje als een soort verkooppraatje van het bedrijf.
