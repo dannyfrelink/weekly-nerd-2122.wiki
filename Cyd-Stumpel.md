@@ -2,4 +2,4 @@
 - Freelancer
 - Beoordelaar Awwwards
 - Bouwt sites met CMS
- + WordPress met back-end PHP
+    - Back-end met PHP
